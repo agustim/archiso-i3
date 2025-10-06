@@ -1,0 +1,7 @@
+# This file is created by ibus-daemon, please do not modify it.
+# This file allows processes on the machine to find the
+# ibus session bus with the below address.
+# If the IBUS_ADDRESS environment variable is set, it will
+# be used rather than this file.
+IBUS_ADDRESS=unix:path=/home/carme/.cache/ibus/dbus-JSdb6jln,guid=5d84ccaf089e9f86bf08077e68e1840e
+IBUS_DAEMON_PID=745

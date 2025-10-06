@@ -1,0 +1,5 @@
+## Mirrorlist Arch Linux
+Server = https://mirror.rackspace.com/archlinux/$repo/os/$arch
+Server = https://mirror.librelabucm.org/archlinux/$repo/os/$arch
+Server = https://mirror.osbeck.com/archlinux/$repo/os/$arch
+Server = https://mirror.eu.oneandone.net/linux/distributions/archlinux/$repo/os/$arch

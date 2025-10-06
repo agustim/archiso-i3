@@ -1,3 +1,4 @@
 out
 workdir
 packages
+airootfs/etc/easytier/config.toml

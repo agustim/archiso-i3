@@ -1,0 +1,11 @@
+[Unit]
+Description=EasyTier Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/easytier-core -c /etc/easytier/config.toml
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -6,6 +6,6 @@ Type = Path
 Target = usr/bin/useradd
 
 [Action]
-Description = Adding user agusti
+Description = Adding user carme
 When = PostTransaction
-Exec = /usr/local/bin/add-user-agusti.sh
+Exec = /usr/local/bin/add-user-carme.sh

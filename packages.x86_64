@@ -11,6 +11,7 @@ mkinitcpio
 networkmanager
 sudo
 iptables-nft
+vim
 
 
 cryptsetup
@@ -43,23 +44,36 @@ docker-compose
 dosfstools
 git
 
-# Wayland + sway
-sway
-swaybg
-swaylock
-waybar
-wofi
-mako
-grim
-slurp
-xdg-desktop-portal-wlr
-xorg-server-xwayland
-foot
-wl-clipboard
-wayland
-wayland-protocols
-wayland-utils
 
+# GNOME
+gnome
+gnome-session
+xorg-xwayland
+gnome-extra
+gdm
+gnome-tweaks
+gnome-terminal
+gnome-control-center
+gnome-system-monitor
+gnome-disk-utility
+nautilus
+eog
+xdg-desktop-portal-gnome
+adwaita-icon-theme
+extension-manager
+
+# Apps útils per a gent gran
+gnome-calculator
+gnome-calendar
+gedit
+geary
+gnome-font-viewer
+orca
+evince
+
+# Extensions GNOME recomanades
+gnome-shell-extension-appindicator
+gnome-shell-extension-caffeine
 
 # Xarxa al live
 dhclient
